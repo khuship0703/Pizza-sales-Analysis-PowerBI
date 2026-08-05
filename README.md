@@ -71,7 +71,7 @@ The dataset contains pizza sales information, including:
 
 ## 📸 Dashboard Preview
 
-![Pizza Sales Dashboard] (Pizza_Sales_Dashboard.png)
+![Pizza Sales Dashboard](Pizza_Sales_Dashboard.png)
 
 ## 👩‍💻 Author
 
